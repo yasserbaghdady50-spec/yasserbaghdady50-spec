@@ -1,16 +1,39 @@
-## Hi there 👋
+# Yasser Baghdady
 
-<!--
-**yasserbaghdady50-spec/yasserbaghdady50-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Lead Materials & Corrosion Engineer
 
-Here are some ideas to get you started:
+Materials and corrosion engineering professional with **18+ years of experience** supporting reliable, safe, and cost-effective asset integrity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Professional Services
+
+- Cathodic Protection (CP) — design review, assessment, and troubleshooting
+- Materials selection, including sour-service applications
+- Corrosion laboratory support and failure analysis
+- Quality control (QC) and inspection
+- Tank integrity and corrosion assessment
+- Technical training and mentoring
+
+### Links
+
+- **Professional Services:** https://yasserbaghdady50-spec.github.io/
+- **LinkedIn:** https://www.linkedin.com/in/yasser-baghdady
+
+---
+
+## مهندس قائد في المواد والتآكل
+
+متخصص في هندسة المواد والتآكل بخبرة تتجاوز **18 عامًا**، مع التركيز على سلامة الأصول وموثوقيتها ورفع كفاءة تشغيلها.
+
+### الخدمات المهنية
+
+- الحماية الكاثودية — مراجعة التصميم والتقييم ومعالجة المشكلات
+- اختيار المواد، بما يشمل تطبيقات الخدمة الحامضية (Sour Service)
+- دعم معامل التآكل وتحليل أسباب الأعطال
+- ضبط الجودة والتفتيش
+- تقييم سلامة الخزانات والتآكل بها
+- التدريب الفني ونقل الخبرة
+
+### الروابط
+
+- **الخدمات المهنية:** https://yasserbaghdady50-spec.github.io/
+- **LinkedIn:** https://www.linkedin.com/in/yasser-baghdady
